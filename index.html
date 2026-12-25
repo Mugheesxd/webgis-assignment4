@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Indus Delta | Mangrove Monitoring</title>
+<link rel="stylesheet" href="style.css">
+<script src="maps.js" defer></script><script src="script.js" defer></script>
+</head>
+<body>
+<header>
+<svg viewBox="0 0 48 48" width="43" fill="none" stroke="#b4eca2" stroke-width="2.6" stroke-linecap="round"><path d="M24 28V13M23 21C13 23 8 17 7 9C17 8 23 13 23 21ZM25 16Q26 3 40 5Q40 17 25 16ZM24 24L11 35M24 24L37 35M24 25V36M4 39Q9 35 14 39T24 39T34 39T44 39"/></svg>
+<div><strong>Indus Delta</strong><small>Mangrove Forest Mapping and Monitoring</small></div>
+<span class="course">Web GIS &nbsp; / &nbsp; MET418</span>
+<button id="about">ⓘ &nbsp; About</button>
+</header>
+<main>
+<aside>
+<section>
+<div class="eyebrow">Mangrove greenness</div>
+<h1>Mean NDVI</h1>
+<p>October – November &nbsp;·&nbsp; 2025 and 2026</p>
+<div class="stat"><span>2025</span><div><i style="width:89.44%"></i></div><b>0.4472</b></div>
+<div class="stat"><span>2026</span><div><i style="width:83.53%"></i></div><b>0.4176</b></div>
+<div class="delta"><strong>↘ &nbsp;0.0296 decrease</strong><span>−6.6%</span></div>
+<button id="analysis">View results &nbsp; →</button>
+</section>
+<section class="layers">
+<div class="eyebrow">Map layers</div>
+<nav id="layers" aria-label="Map layers"></nav>
+</section>
+<footer>Mughees Ur Rehman &nbsp; · &nbsp; FA23-BRG-039</footer>
+</aside>
+<article>
+<div class="toolbar">
+<div><h2 id="title"></h2><p id="subtitle"></p></div>
+<button id="compare" aria-pressed="true"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" width="18"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="M10 1v18"/></svg>Compare</button>
+<a id="download" download title="Download active map" aria-label="Download active map"><svg width="19" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.7" fill="none"><path d="M10 2V13M5 8L10 13L15 8M3 13V17H17V13"/></svg></a>
+</div>
+<div id="viewport" tabindex="0" aria-label="Interactive map. Use arrow keys to pan and plus or minus to zoom.">
+<div id="sheet">
+<img id="base" alt="" draggable="false">
+<img id="left"  alt="2025 NDVI" draggable="false">
+<div id="split"><span>2025</span><span>2026</span>
+<div id="grip" role="slider" tabindex="0" aria-label="Comparison position" aria-valuemin="0" aria-valuemax="100">‹ ›</div></div>
+</div>
+<div class="north">N<svg width="22" viewBox="0 0 22 28"><path d="M11 1L21 26L11 20L1 26Z" fill="#143f38"/><path d="M11 6V18L18 23Z" fill="white"/></svg></div>
+<div class="controls"><button id="plus" aria-label="Zoom in">+</button><button id="minus" aria-label="Zoom out">−</button><button id="reset" aria-label="Reset view" title="Reset view">⌖</button></div>
+<div class="coords" id="coords">Indus Delta · Sindh, Pakistan</div>
+<div id="zoom">1×</div>
+</div>
+<div id="legend"></div>
+</article>
+</main>
+<dialog id="info"><button class="close" aria-label="Close">×</button><div id="content"></div></dialog>
+</body></html>
+
